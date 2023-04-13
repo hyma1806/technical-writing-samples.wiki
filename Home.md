@@ -1,14 +1,19 @@
 # Scheduling Meetings on Google Calendar: A QuickStart Guide
-**# Table of Contents**
+
+# Table of Contents
+
 1. What is Google Calendar?
 2. Prerequisites
 3. Schedule a Meeting
 4. Add Event Details
 5. Guests
+
 ## What is Google Calendar?
 Google Calendar is a digital calendar developed by Google. It helps users manage their time efficiently, allowing them to create, edit, organize, and conduct their events and tasks online. This is a guide on how to schedule a meeting on Google Calendar.
+
 ## Prerequisites
 Create a Google account or log in to your existing one.
+
 ### Schedule a meeting
 1. Go to [Google Calendar](https://calendar.google.com/)
 1. Click **Create** - **Event**
@@ -20,6 +25,7 @@ Create a Google account or log in to your existing one.
 5. Click **Does not repeat** to view other options for recurring meetings.
 
 ![A screenshot of the list of options for recurring meetings](https://user-images.githubusercontent.com/114981418/230692011-f9e8935c-5597-4e5b-9345-cdb773ada418.png))
+
 ### Add Event Details
 1. Click **Google Meet Video Conferencing** to set up a link to the meeting.
 2. Click on the settings icon beside the meeting link to view more options for meeting moderation
