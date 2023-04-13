@@ -2,16 +2,18 @@
 
 # Table of Contents
 
-1. What is Google Calendar?
+1. [What is Google Calendar?](https://github.com/hyma1806/technical-writing-samples/wiki#what-is-google-calendar)
 2. Prerequisites
 3. Schedule a Meeting
 4. Add Event Details
 5. Guests
 
 ## What is Google Calendar?
+
 Google Calendar is a digital calendar developed by Google. It helps users manage their time efficiently, allowing them to create, edit, organize, and conduct their events and tasks online. This is a guide on how to schedule a meeting on Google Calendar.
 
 ## Prerequisites
+
 Create a Google account or log in to your existing one.
 
 ### Schedule a meeting
