@@ -2,11 +2,11 @@
 
 # Table of Contents
 
-1. [What is Google Calendar?](https://github.com/hyma1806/technical-writing-samples/wiki#what-is-google-calendar)
-2. [Prerequisites](https://github.com/hyma1806/technical-writing-samples/wiki/Home/_edit#prerequisites)
-3. [Schedule a Meeting](https://github.com/hyma1806/technical-writing-samples/wiki/Home/_edit#schedule-a-meeting)
-4. [Add Event Details](https://github.com/hyma1806/technical-writing-samples/wiki/Home/_edit#add-event-details)
-5. [Guests](https://github.com/hyma1806/technical-writing-samples/wiki/Home/_edit#guests)
+1. [What is Google Calendar?](#what-is-google-calendar)
+2. [Prerequisites](#prerequisites)
+3. [Schedule a Meeting](#schedule-a-meeting)
+4. [Add Event Details](#add-event-details)
+5. [Guests](#guests)
 
 ## What is Google Calendar?
 
